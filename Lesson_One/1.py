@@ -1,4 +1,4 @@
-first_number = int(input("Enter Your First Desired Number"))
-second_number = int(input("Enter Your Seconds Desired Number"))
+first_number = int(input("Enter your first desired number "))
+second_number = int(input("Enter your seconds desired number "))
 total = first_number + second_number
-print("The Total Answer Is", total)
+print("The total answer is", total)
